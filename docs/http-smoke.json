@@ -1,0 +1,7 @@
+{
+  "real_loopback_events": 10,
+  "sensor_nodes": 2,
+  "correlated_windows": 1,
+  "http_replay_duplicates": 10,
+  "case_acknowledgement": true
+}

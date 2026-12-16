@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Network deception & correlation" />
+    <title>CanaryMesh | Workstation</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div>
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">⌬</span>CanaryMesh
+          </div>
+          <p class="sub">Network deception & correlation</p>
+        </div>
+        <nav class="nav" aria-label="Workspace">
+          <button data-view="overview">
+            <span class="navicon" aria-hidden="true">◫</span>Operations</button
+          ><button data-view="incidents">
+            <span class="navicon" aria-hidden="true">◇</span>Incident queue</button
+          ><button data-view="events">
+            <span class="navicon" aria-hidden="true">≡</span>Event explorer</button
+          ><button data-view="ingest">
+            <span class="navicon" aria-hidden="true">⇥</span>Ingestion
+          </button>
+        </nav>
+        <div class="sidebar-bottom">
+          <span class="status-dot"></span>Local workstation<br />Read-only
+          analysis &amp; lab data
+        </div>
+      </aside>
+      <main class="main">
+        <div class="topbar">
+          <span class="breadcrumb"
+            >CanaryMesh / <strong id="crumb">Overview</strong></span
+          >
+          <div class="top-actions">
+            <span class="tag neutral">LOCAL LAB</span
+            ><button class="btn ghost" id="refresh">Refresh</button>
+          </div>
+        </div>
+        <div id="content" aria-live="polite">
+          <div class="empty">Loading workspace…</div>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>
